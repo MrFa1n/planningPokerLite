@@ -1,5 +1,9 @@
 # 🔭 Planning Poker
 
+<p align="center">
+  <a href="https://boosty.to/mrfa1n/donate"><img src="assets/badges/boosty.svg" alt="Поддержать Planning Poker на Boosty"></a>
+</p>
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Realtime](https://img.shields.io/badge/realtime-MQTT-brightgreen.svg)
 ![Deployment](https://img.shields.io/badge/deployment-GitHub_Pages-orange.svg)
